@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TransitAdvisory Partners | Global Administrative Support</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Lexend:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .brand-font { font-family: 'Lexend', sans-serif; }
+        .bg-navy { background-color: #0f172a; }
+        .text-gold { color: #c4a47c; }
+        .border-gold { border-color: #c4a47c; }
+        .hero-gradient {
+            background: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.9)), 
+                        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover; background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <div class="bg-amber-50 border-b border-amber-200 py-2">
+        <div class="container mx-auto px-6 text-center text-[10px] md:text-xs text-amber-800 font-medium uppercase tracking-widest">
+            <i class="fas fa-balance-scale mr-2"></i> Administrative Support Services Only • Not a Law Firm • No Legal Advice Provided
+        </div>
+    </div>
+
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="bg-navy text-white p-2 rounded shadow-lg">
+                    <i class="fas fa-passport text-xl"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-bold tracking-tighter text-navy block leading-none">TransitAdvisory</span>
+                    <span class="text-[10px] uppercase tracking-[0.3em] text-slate-500 font-bold">Partners</span>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#services" class="hover:text-navy transition">Services</a>
+                <a href="#pricing" class="hover:text-navy transition">Pricing</a>
+                <a href="#compliance" class="hover:text-navy transition">Compliance</a>
+                <a href="#contact" class="bg-navy text-white px-6 py-2.5 rounded-full hover:bg-slate-800 transition shadow-md">Begin Application</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-navy text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t p-6 flex flex-col space-y-4 font-bold shadow-xl">
+            <a href="#services">Services</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#compliance">Compliance</a>
+            <a href="#contact" class="text-blue-600">Begin Application</a>
+        </div>
+    </nav>
+
+    <section class="hero-gradient py-20 md:py-32 text-white">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="bg-blue-600/30 text-blue-300 px-4 py-1 rounded-full text-xs font-bold uppercase mb-6 inline-block border border-blue-500/30">
+                    <i class="fas fa-shield-check mr-2"></i> Canada-Based Operations
+                </span>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                    Global Mobility <br><span class="text-gold">Made Predictable.</span>
+                </h1>
+                <p class="text-lg text-slate-300 mb-8 max-w-lg leading-relaxed">
+                    We provide high-infrastructure administrative support for your international paperwork. No legal jargon—just structured, efficient document processing.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contact" class="bg-white text-navy px-8 py-4 rounded font-bold text-center hover:bg-slate-100 transition shadow-lg">Start Paperwork</a>
+                    <a href="#services" class="border border-slate-500 px-8 py-4 rounded font-bold text-center hover:bg-white/10 transition">View Core Model</a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-2xl p-8 text-slate-900">
+                <h3 class="text-xl font-bold mb-6 flex items-center border-b pb-4">
+                    <i class="fas fa-id-card-alt text-blue-600 mr-3"></i> Our Business DNA
+                </h3>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="space-y-3">
+                        <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">We Are:</p>
+                        <ul class="text-sm space-y-2">
+                            <li class="flex items-center text-green-700 font-semibold"><i class="fas fa-check-circle mr-2"></i> Admin Support</li>
+                            <li class="flex items-center text-green-700 font-semibold"><i class="fas fa-check-circle mr-2"></i> BPO Platform</li>
+                            <li class="flex items-center text-green-700 font-semibold"><i class="fas fa-check-circle mr-2"></i> Data Facilitation</li>
+                        </ul>
+                    </div>
+                    <div class="space-y-3 border-l pl-4">
+                        <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">We Are NOT:</p>
+                        <ul class="text-sm space-y-2">
+                            <li class="flex items-center text-red-600 font-semibold"><i class="fas fa-times-circle mr-2"></i> Legal Advisors</li>
+                            <li class="flex items-center text-red-600 font-semibold"><i class="fas fa-times-circle mr-2"></i> Embassy Agents</li>
+                            <li class="flex items-center text-red-600 font-semibold"><i class="fas fa-times-circle mr-2"></i> Consultants</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-8 bg-slate-50 p-4 rounded-lg text-xs italic text-slate-500 border border-slate-200">
+                    "All decisions regarding visas and approvals are made solely by government authorities. Our role is strictly administrative logistics."
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">The Administrative Infrastructure</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">We provide the technical and organizational backbone for application submission.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-50 p-8 rounded-xl border border-slate-200 hover:shadow-xl transition">
+                    <div class="text-blue-600 mb-4 text-3xl"><i class="fas fa-file-invoice"></i></div>
+                    <h4 class="text-xl font-bold mb-4">Document Logic</h4>
+                    <p class="text-slate-600 text-sm mb-4 leading-relaxed">Systematic organization of file structures, bank statements, and identity documents for portal compliance.</p>
+                    <ul class="text-xs space-y-2 text-slate-500">
+                        <li><i class="fas fa-check mr-2 text-green-500"></i> Checklist Preparation</li>
+                        <li><i class="fas fa-check mr-2 text-green-500"></i> Formatting & Uploads</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50 p-8 rounded-xl border border-slate-200 hover:shadow-xl transition">
+                    <div class="text-blue-600 mb-4 text-3xl"><i class="fas fa-keyboard"></i></div>
+                    <h4 class="text-xl font-bold mb-4">Form Support</h4>
+                    <p class="text-slate-600 text-sm mb-4 leading-relaxed">Transcription and administrative entry of client data into official government application portals.</p>
+                    <ul class="text-xs space-y-2 text-slate-500">
+                        <li><i class="fas fa-check mr-2 text-green-500"></i> Transcription Error Review</li>
+                        <li><i class="fas fa-check mr-2 text-green-500"></i> Portal Navigation</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50 p-8 rounded-xl border border-slate-200 hover:shadow-xl transition">
+                    <div class="text-blue-600 mb-4 text-3xl"><i class="fas fa-calendar-alt"></i></div>
+                    <h4 class="text-xl font-bold mb-4">BPO Operations</h4>
+                    <p class="text-slate-600 text-sm mb-4 leading-relaxed">Handling the operational burden of appointment scheduling and application tracking.</p>
+                    <ul class="text-xs space-y-2 text-slate-500">
+                        <li><i class="fas fa-check mr-2 text-green-500"></i> Appointment Booking</li>
+                        <li><i class="fas fa-check mr-2 text-green-500"></i> Admin Communication</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-20 bg-slate-900 text-white overflow-hidden relative">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Support Packages</h2>
+                <p class="text-slate-400">Transparent, fixed administrative fees.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white text-slate-900 rounded-2xl p-8 border-t-8 border-green-500 flex flex-col">
+                    <div class="text-green-600 font-bold uppercase tracking-widest text-xs mb-4">🟢 Basic Support</div>
+                    <div class="text-4xl font-bold mb-6">CAD $129</div>
+                    <ul class="space-y-4 text-sm mb-8 flex-grow">
+                        <li><i class="fas fa-file-alt mr-2 text-green-500"></i> Application Roadmap</li>
+                        <li><i class="fas fa-file-alt mr-2 text-green-500"></i> Basic Form Filling</li>
+                        <li><i class="fas fa-file-alt mr-2 text-green-500"></i> Portal Navigation</li>
+                    </ul>
+                    <a href="#contact" class="bg-slate-100 py-3 rounded text-center font-bold hover:bg-green-50 transition">Select Basic</a>
+                </div>
+
+                <div class="bg-white text-slate-900 rounded-2xl p-8 border-t-8 border-yellow-500 scale-105 shadow-2xl flex flex-col relative">
+                    <div class="absolute -top-4 right-4 bg-yellow-500 text-white px-3 py-1 text-[10px] font-bold rounded">MOST POPULAR</div>
+                    <div class="text-yellow-600 font-bold uppercase tracking-widest text-xs mb-4">🟡 Standard Support</div>
+                    <div class="text-4xl font-bold mb-6">CAD $249</div>
+                    <ul class="space-y-4 text-sm mb-8 flex-grow font-medium">
+                        <li><i class="fas fa-check-double mr-2 text-yellow-500"></i> Advanced Form Assistance</li>
+                        <li><i class="fas fa-check-double mr-2 text-yellow-500"></i> Appointment Booking</li>
+                        <li><i class="fas fa-check-double mr-2 text-yellow-500"></i> Document Formatting</li>
+                        <li><i class="fas fa-check-double mr-2 text-yellow-500"></i> Final Admin Review</li>
+                    </ul>
+                    <a href="#contact" class="bg-navy text-white py-3 rounded text-center font-bold hover:bg-slate-800 transition shadow-lg">Select Standard</a>
+                </div>
+
+                <div class="bg-white text-slate-900 rounded-2xl p-8 border-t-8 border-red-500 flex flex-col">
+                    <div class="text-red-600 font-bold uppercase tracking-widest text-xs mb-4">🔴 Premium / Express</div>
+                    <div class="text-4xl font-bold mb-6">CAD $449</div>
+                    <ul class="space-y-4 text-sm mb-8 flex-grow">
+                        <li><i class="fas fa-bolt mr-2 text-red-500"></i> Fast-Track Processing</li>
+                        <li><i class="fas fa-bolt mr-2 text-red-500"></i> Complex Paperwork Support</li>
+                        <li><i class="fas fa-bolt mr-2 text-red-500"></i> High-Touch Support</li>
+                        <li><i class="fas fa-bolt mr-2 text-red-500"></i> Student/Business Packages</li>
+                    </ul>
+                    <a href="#contact" class="bg-slate-100 py-3 rounded text-center font-bold hover:bg-red-50 transition">Select Premium</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                <div class="bg-navy p-8 text-white">
+                    <h3 class="text-2xl font-bold">Initiate Intake</h3>
+                    <p class="text-slate-400 text-sm mt-2">Professional data collection for administrative processing.</p>
+                </div>
+                <form class="p-8 space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Full Name</label>
+                            <input type="text" class="w-full bg-white border border-slate-300 p-3 rounded focus:border-blue-500 outline-none transition" placeholder="John Doe">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Email Address</label>
+                            <input type="email" class="w-full bg-white border border-slate-300 p-3 rounded focus:border-blue-500 outline-none transition" placeholder="john@transitadvisory.com">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Phone</label>
+                            <input type="tel" class="w-full bg-white border border-slate-300 p-3 rounded focus:border-blue-500 outline-none transition" placeholder="+1 (000) 000-0000">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Service Package</label>
+                            <select class="w-full bg-white border border-slate-300 p-3 rounded focus:border-blue-500 outline-none transition">
+                                <option>Standard Support (CAD $249)</option>
+                                <option>Basic Assistance (CAD $129)</option>
+                                <option>Premium Express (CAD $449)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-slate-500 mb-2">Case Summary (Administrative Only)</label>
+                        <textarea class="w-full bg-white border border-slate-300 p-3 rounded focus:border-blue-500 outline-none transition h-32" placeholder="Describe the application you need paperwork assistance with..."></textarea>
+                    </div>
+
+                    <div class="bg-white p-4 rounded border border-slate-200">
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="checkbox" class="mt-1 h-4 w-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500" required>
+                            <span class="text-xs text-slate-600 italic">
+                                I acknowledge that TransitAdvisory Partners provides <strong>administrative support only</strong>. I understand they are not immigration consultants or lawyers, do not provide legal advice, and do not guarantee application outcomes.
+                            </span>
+                        </label>
+                    </div>
+
+                    <button class="w-full bg-navy text-white font-bold py-4 rounded-lg hover:shadow-xl transition flex items-center justify-center">
+                        <i class="fas fa-paper-plane mr-3"></i> Submit Intake Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer id="compliance" class="bg-navy text-slate-400 py-16 border-t border-slate-800">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-2">
+                    <h5 class="text-white font-bold text-lg mb-4 uppercase tracking-widest">Master Disclaimer</h5>
+                    <p class="text-xs leading-relaxed mb-4">
+                        We are not immigration consultants, lawyers, or legal representatives. We do not provide legal advice or immigration advice. We do not represent clients before any embassy, government authority, or institution. All decisions are made solely by embassies, immigration authorities, and government agencies.
+                    </p>
+                    <p class="text-xs leading-relaxed">
+                        Our services are limited strictly to administrative support, including document preparation assistance, application guidance, form support, appointment booking, file organization, and technical submission support. No guarantees are provided regarding approvals, outcomes, processing times, or decisions.
+                    </p>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-4 uppercase text-xs tracking-widest">Contact Desk</h5>
+                    <ul class="text-sm space-y-2">
+                        <li><i class="fas fa-envelope text-gold mr-2"></i> steve@transitadvisory.com</li>
+                        <li><i class="fas fa-envelope text-gold mr-2"></i> M.elhassan505@gmail.com</li>
+                        <li><i class="fas fa-phone text-gold mr-2"></i> +1 403 463 2413</li>
+                        <li><i class="fas fa-phone text-gold mr-2"></i> +1 587 437 2883</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-4 uppercase text-xs tracking-widest">Jurisdiction</h5>
+                    <p class="text-[10px] uppercase">Headquarters: Alberta, Canada</p>
+                    <p class="text-[10px] mt-2 italic">Governed by the laws of Canada. Administrative Infrastructure Provider.</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-[10px] uppercase tracking-widest">
+                <p>&copy; 2026 TransitAdvisory Partners. All Rights Reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition">Terms</a>
+                    <a href="#" class="hover:text-white transition">Privacy</a>
+                    <a href="#" class="hover:text-white transition">Refunds</a>
+                    <a href="#" class="hover:text-white transition">Scope</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
